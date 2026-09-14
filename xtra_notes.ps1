@@ -2,8 +2,8 @@
 # obsidian
 ##########################################################
 
-$Global:OX_ELEMENT.ob = "$Global:OX_OXIDIAN\.obsidian\community-plugins.json"
-$Global:OX_ELEMENT.ob_ = "$Global:OX_OXIDIAN\.obsidian\plugins"
+$Global:OX_ELEMENT.ob = "$Global:OX_OBSIDIAN\community-plugins.json"
+$Global:OX_ELEMENT.ob_ = "$Global:OX_OBSIDIAN\plugins"
 
 ##########################################################
 # logseq
